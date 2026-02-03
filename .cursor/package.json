@@ -1,0 +1,31 @@
+{
+  "name": "evoveo-tech-cursor-rules-for-testers",
+  "version": "1.0.0",
+  "description": "EvoVeo Tech internal Cursor resources for manual and automation testing.",
+  "scripts": {
+    "generate": "node scripts/regenerate-readme.js"
+  },
+  "author": "EvoVeo Tech",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/evoveotech/awesome-cursorrules-for-testers.git"
+  },
+  "keywords": [
+    "cursor",
+    "evoveo",
+    "testing",
+    "testers",
+    "resources",
+    "prompts",
+    "tools",
+    "automation",
+    "playwright",
+    "playwright-mcp",
+    "a11y",
+    "accessibility",
+    "test automation"
+  ]
+}
+
